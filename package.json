@@ -23,16 +23,14 @@
     "build:types": "tsc --ignoreConfig --declaration --emitDeclarationOnly --outDir dist --skipLibCheck --target es2020 --module esnext --moduleResolution bundler src/index.ts",
     "test": "bun test",
     "test:coverage": "bun test --coverage",
-    "lint": "biome lint src",
-    "lint:fix": "biome lint src --write",
-    "fmt:fix": "biome format src --write",
-    "fmt": "biome format src",
     "typecheck": "bun check",
-    "biome": "biome check src",
-    "biome:fix": "biome check src --write",
-    "all": "bun run fmt:fix && bun run lint:fix && bun run biome:fix && bun run typecheck && bun run test:coverage",
-    "prepublishOnly": "bun run typecheck && bun run biome && bun run test && bun run build && bun test-usage.js",
-    "publish:public": "npm publish --access public"
+    "publish:public": "npm publish --access public",
+    "lint": "bun lint --no-script src",
+    "lint:fix": "bun lint --no-script --fix src",
+    "fmt": "bun fmt --no-script --check src",
+    "fmt:fix": "bun fmt --no-script src",
+    "all": "bun run fmt:fix && bun run lint:fix && bun run typecheck && bun run test:coverage",
+    "prepublishOnly": "bun run typecheck && bun run lint && bun run fmt && bun run test && bun run build && bun test-usage.js"
   },
   "keywords": [
     "steganography",
@@ -58,7 +56,6 @@
   },
   "homepage": "https://github.com/alexjeffcott/zws#readme",
   "devDependencies": {
-    "@biomejs/biome": "^2.5.15",
     "@types/bun": "^1.5.0",
     "typescript": "^7.1.2"
   }

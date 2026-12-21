@@ -1,0 +1,6 @@
+[lint]
+
+[fmt]
+singleQuote = true
+semi = false
+sortImports = true
