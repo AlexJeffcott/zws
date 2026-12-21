@@ -1,4 +1,5 @@
 import { expect, test } from 'bun:test'
+
 import zws from '../index'
 import { A, EXCLAMATION, H, I, SPACE, ZERO } from './testConstants'
 

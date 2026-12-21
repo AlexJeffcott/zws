@@ -1,4 +1,5 @@
 import { expect, test } from 'bun:test'
+
 import zws from '../index'
 
 test('removes embedded data from text', () => {
