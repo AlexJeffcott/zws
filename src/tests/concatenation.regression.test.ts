@@ -1,4 +1,5 @@
 import { expect, test } from 'bun:test'
+
 import zws from '../index'
 
 // Regression suite for wire-format ambiguity. The original marker-pair format

@@ -1,4 +1,5 @@
 import { expect, test } from 'bun:test'
+
 import zws from '../index'
 
 test('encodeData throws on data exceeding MAX_DATA_LENGTH', () => {

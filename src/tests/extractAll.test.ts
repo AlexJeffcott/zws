@@ -1,4 +1,5 @@
 import { expect, test } from 'bun:test'
+
 import zws from '../index'
 
 test('returns empty array when text has no embedded data', () => {
